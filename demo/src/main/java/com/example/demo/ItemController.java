@@ -9,8 +9,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/items")
-@CrossOrigin(origins = "*")
+//@CrossOrigin(origins = "*")
 //@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://item-frontend-feb.vercel.app")
+
 
 public class ItemController {
 
